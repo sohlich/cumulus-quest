@@ -1,0 +1,14 @@
+{
+  "name": "cumulus-quest",
+  "version": "1.0.0",
+  "description": "Gamified AWS Cloud Practitioner Essentials course with SQLite progress tracking",
+  "private": true,
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "UNLOCK_ALL=true node --watch server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT"
+}

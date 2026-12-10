@@ -1,0 +1,15 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: cumulus-quest
+resources:
+  - namespace.yaml
+  - pvc.yaml
+  - deployment.yaml
+  - service.yaml
+  - middleware.yaml
+  - ingress.yaml
+images:
+  - name: cumulus-quest
+    # Set to wherever you push the image (GHCR via the included workflow, or a local registry).
+    newName: ghcr.io/CHANGE_ME/cumulus-quest
+    newTag: latest

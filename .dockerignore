@@ -1,0 +1,9 @@
+data
+deploy
+.github
+test
+*.db
+*.db-*
+node_modules
+.git
+README.md

@@ -1,0 +1,23 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: cumulus-quest
+  labels:
+    app.kubernetes.io/name: cumulus-quest
+  annotations:
+    # Format is <namespace>-<middleware name>@kubernetescrd. Order matters: redirect, then strip.
+    traefik.ingress.kubernetes.io/router.middlewares: cumulus-quest-aws-learning-slash@kubernetescrd,cumulus-quest-aws-learning-strip@kubernetescrd
+spec:
+  # K3s ships Traefik as the default ingress controller.
+  ingressClassName: traefik
+  rules:
+    - host: cpe.homelab.local # change to a hostname that resolves to your cluster
+      http:
+        paths:
+          - path: /aws-learning
+            pathType: Prefix
+            backend:
+              service:
+                name: cumulus-quest
+                port:
+                  name: http

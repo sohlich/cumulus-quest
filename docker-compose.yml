@@ -1,0 +1,19 @@
+services:
+  cumulus-quest:
+    build: .
+    image: cumulus-quest:local
+    container_name: cumulus-quest
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      DB_PATH: /data/quest.db
+      # Set to "true" to open every module and the final boss without gating.
+      UNLOCK_ALL: "false"
+      TZ: Europe/Prague
+    volumes:
+      - quest-data:/data
+    restart: unless-stopped
+
+volumes:
+  quest-data:
