@@ -11,8 +11,7 @@ spec:
   # K3s ships Traefik as the default ingress controller.
   ingressClassName: traefik
   rules:
-    - host: cpe.homelab.local # change to a hostname that resolves to your cluster
-      http:
+    - http:
         paths:
           - path: /aws-learning
             pathType: Prefix

@@ -48,7 +48,6 @@ that serves the app under `/aws-learning/` (Traefik Middlewares in `middleware.y
      to that node, since the image only exists there.
 2. Edit the placeholders:
    - `deploy/k8s/kustomization.yaml` → `images[0].newName`
-   - `deploy/k8s/ingress.yaml` → `host`
    - `deploy/argocd/application.yaml` → `repoURL`
 3. Apply the ArgoCD Application:
    ```bash
