@@ -11,5 +11,5 @@ resources:
 images:
   - name: cumulus-quest
     # Set to wherever you push the image (GHCR via the included workflow, or a local registry).
-    newName: ghcr.io/CHANGE_ME/cumulus-quest
+    newName: ghcr.io/sohlich/cumulus-quest
     newTag: latest
