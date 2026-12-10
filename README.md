@@ -4,7 +4,8 @@ A gamified, self-hosted take on **AWS Cloud Practitioner Essentials** (CLF-C02 p
 Read short lessons, clear each "island's" knowledge check to unlock the next one, play Term Match,
 and finish with a timed mock exam: the **Certification Citadel**.
 
-- 13 modules / 43 lessons / 85 questions, following the Skill Builder course outline and the CLF-C02 exam guide
+- Two courses: **Cloud Practitioner Essentials** (13 modules, 43 lessons, 85 questions; CLF-C02) and
+  **Solutions Architect Professional** (12 modules, 36 lessons, 72 questions; SAP-C03 exam guide)
 - XP, levels, daily streaks, 14 badges, a leaderboard for several players, and a list of your weak questions
 - Answers are graded **on the server**, so the browser never receives the answer key
 - Progress is stored in **SQLite** through Node's built-in `node:sqlite`, so there are **zero npm dependencies**
